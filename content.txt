@@ -1,0 +1,45 @@
+# T-VIRUS
+
+## 1. Project Lore
+
+**[CLASSIFIED — CLEARANCE LEVEL VIOLET REQUIRED]** On Day Zero, a refrigeration unit failed in a sublevel laboratory that does not exist on any official blueprint. The pathogen designated T-VIRUS was never meant to survive atmospheric contact. It was engineered for controlled testing — slow necrotic progression, manageable reanimation parameters, theoretical vaccine compatibility. Those parameters are no longer relevant. By Hour 48, the first responders stopped responding. By Day 4, the National Guard established perimeter checkpoints. By Day 7, they began shooting anyone without a purple wristband.
+
+**[EXCERPT — LEAKED CDC INTERNAL MEMORANDUM]** The infected do not run. They do not rage. They shuffle. They remember. They gather at chain-link fences and press their gray faces against the wire, watching. The pathogen preserves just enough motor function, just enough recognition. Your neighbor will find you. Your mother will find you. They will scratch at your door until their fingernails are gone, and then they will use their teeth. Current infection vectors include: direct fluid contact, open wound exposure, prolonged proximity to Stage 3+ carriers. Aerosolized transmission confirmed in enclosed ventilation systems. There is no Stage 5. Stage 4 is terminal.
+
+**[EMERGENCY BROADCAST — PURPLE ALERT ACTIVE]** Holders are CARRIERS. This is not metaphor. Your wallet address has been registered with provisional containment authorities. The purple wristband protocol grants passage through designated checkpoints — it does not indicate immunity, recovery, or safety. It indicates you are still useful. You are still ambulatory. You are still capable of following instructions. When you stop being useful, the wristband will be removed. The body will be processed. The cure will not arrive. We were warned.
+
+## 2. Twitter Bio
+
+🟣 PURPLE ALERT — ACTIVE OUTBREAK 🟣 Day 10. Borders sealed. You're either a CARRIER or you're shuffling. Wristband holders only. THE CURE WILL NOT ARRIVE.
+
+## 3. Twitter Post Captions
+
+**Absurdist Humor:**
+CDC says avoid contact with infected loved ones. My ex has been scratching at my window for 6 hours. Honestly her communication skills have improved. 🟣 T-VIRUS — CONTAINMENT BREACHED
+
+**Hype:**
+CHECKPOINT DELTA NOW ACCEPTING PURPLE WRISTBANDS. Holders verified. Passage granted. Non-holders will be processed. Day 11 approaches. Are you registered? 🟣 WE WERE WARNED
+
+**Community:**
+To every CARRIER reading this from behind the barricades: You're not alone. You're not cured. But you're still here. Still ambulatory. Still holding. The shuffling masses cannot take what we refuse to drop. 🟣 INFECTED, NOT DEAD
+
+**Lore Drop:**
+[LEAKED AUDIO — SITE 7 EXTRACTION TEAM] "They're not attacking. They're... waiting. Hundreds of them. Just standing in the parking structure. Watching the elevator doors. How do they know we're—" [SIGNAL LOST] 🟣 STAGE 4 — DO NOT APPROACH
+
+**Meme Format:**
+POV: You held through the dip
+The shuffling horde outside your bunker: 👁️👁️
+Your purple wristband: ✨still valid✨
+THE CURE WILL NOT ARRIVE but neither will my sell order 🟣
+
+## 4. Landing Page Headline
+
+"STAGE 4 — YOU ARE ALREADY INFECTED"
+
+## 5. Landing Page Subheadline
+
+The purple wristband doesn't save you. It just proves you're still worth saving — for now.
+
+## 6. Project Meta
+
+{"ticker":"$TVIRUS","theme":"outbreak","colors":"containment purple and quarantine gray","mascot":"faceless humanoid in torn hospital gown with purple wristband visible through chain-link fence hands pressed against wire one clouded eye partially open mouth frozen mid-moan patient intake tag still attached to toe","vibe":"clinical"}
